@@ -1,9 +1,9 @@
-Welcome to the mailbehaviours wiki!
+# Welcome to the Mail Behaviours plugin wiki!
 
 It is still under construction, please stay tuned...
 
-[[Ticket or Followup On Behalf]]
-[[Add watcher]]
+1. [[Ticket or Followup On Behalf]]
+1. [[Add watcher]]
 
 Regards,
 Tomolimo
