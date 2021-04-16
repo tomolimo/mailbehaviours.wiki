@@ -3,7 +3,7 @@
 Beware that it is still under construction, please stay tuned...
 
 ## Introduction
-Let's talk about a scenarii: 
+Let's talk about some scenarii: 
 * You are Donald Trailblazer IT technician (email: donald.trailblazer@mail.local), working on laptop issues.
 * One of your users is Alice Kramden (email: alice.kramden@mail.local).
 
