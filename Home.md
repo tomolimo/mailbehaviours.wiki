@@ -28,7 +28,7 @@ In any of the previously explained scenarii, you may use the "Add watcher" featu
 ## Content
 
 1. [[On Behalf feature]]
-1. [[Add watcher]]
+1. [[Add watcher feature]]
 
 Regards,
 Tomolimo
