@@ -1,7 +1,5 @@
 # Welcome to the Mail Behaviours plugin wiki!
 
-Beware that it is still under construction, please stay tuned...
-
 ## Introduction
 Let's talk about some scenarii: 
 * You are Donald Trailblazer IT technician (email: donald.trailblazer@mail.local), working on laptop issues.
@@ -31,5 +29,3 @@ You may need to create tickets with watchers (users and/or groups), for that you
 1. [[Add watcher feature]]
 1. [[Regular Expression]]
 
-Regards,
-Tomolimo
