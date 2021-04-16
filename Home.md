@@ -1,6 +1,9 @@
 Welcome to the mailbehaviours wiki!
 
-It is under construction, and will come soon, stay tuned
+It is still under construction, please stay tuned...
+
+[[Ticket or Followup On Behalf]]
+[[Add watcher]]
 
 Regards,
 Tomolimo
