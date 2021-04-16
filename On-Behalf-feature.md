@@ -4,4 +4,4 @@ When you received an email and want to sent it to GLPI, and you want that the in
 1. Let's see the initial received email:  
 [[images/initial email.png]]
 1. Forward the initial email to glpi. Don't forget to add ## in front of the "From" like shown below:
-[[images/forwarded email.png]]
+[[images/forwarded  email.png]]
