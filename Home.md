@@ -29,6 +29,7 @@ You may need to create tickets with watchers (users and/or groups), for that you
 
 1. [[On Behalf feature]]
 1. [[Add watcher feature]]
+1. [[Regular Expression]]
 
 Regards,
 Tomolimo
