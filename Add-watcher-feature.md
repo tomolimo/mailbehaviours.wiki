@@ -6,7 +6,8 @@ This feature enables you to add as many watcher as you want (users and/or groups
 
 [[images/add-watchers email.png]]
 
-In this example, the plugin will add the following users: Donald, and the user with email my.manager@acme.com in the watcher list of the ticket, and the plugin will add the group with the name "itgroup" in the watcher list.
+In this example, the plugin will add the following users: Donald Trailblazer and My Manager (the user in GLPI with this name) in the watcher list of the ticket, and the plugin will add the group with the name "itgroup" in the watcher list.
+
 
 
 
