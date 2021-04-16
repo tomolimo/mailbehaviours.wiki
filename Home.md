@@ -23,7 +23,7 @@ Let's talk about some scenarii:
 1. Or you can forward the email to GLPI using the [[On Behalf feature]] of this plugin, so that the followup will be created into the ticket as if Alice had sent it directly to GLPI: she will be the creator of the followup.
 
 ### Scenario: add watcher:
-During the ticket creation "On Behalf", you may use the "Add watcher" feature, see below the [[Add watcher]] section. This feature enables you to add as many watcher as you want (users or groups).
+You may need to create tickets with watchers (users and/or groups), for that you may use the "Add watcher" feature, see below the [[Add watcher]] section. This feature enables you to add as many watcher as you want (users and/or groups). Of course GLPI may by default add all the users in CC of the email. But this is limited to users, and the drawback is that these users will receive the initial emails. With the [[Add watcher feature]], the users will not by carbon copy of the initial email, but will only be added as watchers in the ticket (if notifications to watchers are enabled, then they may receive a GLPI notification).
 
 ## Content
 
